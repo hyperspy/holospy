@@ -48,7 +48,9 @@ Create a signal instance.
   python:dict, optional
   ```
 
-  : A dictionary whose items are stored as attributes.
+  : A dictionary whose items are stored as attributes. Only the
+    `_lazy`, `ragged` and learning-results keys are restored;
+    other keys are ignored.
 
   **metadata**
   ```rst
@@ -506,7 +508,9 @@ Create a signal instance.
   python:dict, optional
   ```
 
-  : A dictionary whose items are stored as attributes.
+  : A dictionary whose items are stored as attributes. Only the
+    `_lazy`, `ragged` and learning-results keys are restored;
+    other keys are ignored.
 
   **metadata**
   ```rst
